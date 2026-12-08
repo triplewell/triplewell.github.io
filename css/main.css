@@ -17,7 +17,7 @@ body {
 	height:40%;
         font-family:'Marko One','Chewy', cursive, serif;
         margin-top:2.2cm;  /*祝词的上边距*/
-        margin-left:18cm;  /*祝词的左边距*/
+        margin-left:15cm;  /*祝词的左边距*/
         text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,-1px 1px 0 #000, 1px 1px 0 #000; /*利用四重阴影设置文字描边效果*/
 	text-align:center; /*祝词的对齐方式*/
 }
