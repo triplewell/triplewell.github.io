@@ -67,12 +67,12 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.7em;
-	color:#38044e;
+	color:#FFF000;
         background-color:rgba(152,174,254,0.6);       /*文字背景色及不透明度设置*/
         width:fit-content;         /*文字背景色自适应文字长度*/
         margin:left;               /*带背景色的文字自动居中*/
-	font-family:'Marko One''Chewy', cursive, serif;
-	text-shadow:1px 1px #000;
+	font-family:'Marko One','Chewy', cursive, serif;
+	text-shadow:0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h2 {
@@ -92,11 +92,11 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.7em;
-	color:#38044e;
+	color:#FFFFFF;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One''Chewy', cursive, serif;
+	font-family:'Marko One','Chewy', cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
@@ -117,11 +117,11 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.7em;
-	color:#38044e;
+	color:#32CD32;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One''Chewy', cursive, serif;
+	font-family:'Marko One','Chewy', cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
@@ -142,11 +142,11 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.7em;
-	color:#38044e;
+	color:#FF7F50;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One''Chewy', cursive, serif;
+	font-family:'Marko One','Chewy', cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
@@ -171,7 +171,7 @@ body {
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One''Chewy', cursive, serif;
+	font-family:'Marko One','Chewy', cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
@@ -195,7 +195,7 @@ body {
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One''Chewy', cursive, serif;
+	font-family:'Marko One','Chewy', cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
@@ -291,7 +291,7 @@ body {
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
-	font-family:'Marko One', cursive, serif;
+	font-family:'Marko One','Chewy' cursive, serif;
 	text-shadow:1px 1px #000;
 }
 
