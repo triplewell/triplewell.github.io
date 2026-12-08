@@ -72,7 +72,7 @@ body {
         width:fit-content;         /*文字背景色自适应文字长度*/
         margin:left;               /*带背景色的文字自动居中*/
 	font-family:'Marko One','Chewy', cursive, serif;
-	text-shadow:0 1px 3px rgba(0, 0, 0, 0.55);
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h2 {
@@ -97,7 +97,7 @@ body {
         width:fit-content;
         margin:left;
 	font-family:'Marko One','Chewy', cursive, serif;
-	text-shadow:1px 1px #000;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h3 {
@@ -122,7 +122,7 @@ body {
         width:fit-content;
         margin:left;
 	font-family:'Marko One','Chewy', cursive, serif;
-	text-shadow:1px 1px #000;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h4 {
@@ -147,7 +147,7 @@ body {
         width:fit-content;
         margin:left;
 	font-family:'Marko One','Chewy', cursive, serif;
-	text-shadow:1px 1px #000;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h5 {
@@ -172,7 +172,7 @@ body {
         width:fit-content;
         margin:left;
 	font-family:'Marko One','Chewy', cursive, serif;
-	text-shadow:1px 1px #000;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
 }
 
 .h6 {
