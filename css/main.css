@@ -191,7 +191,7 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.9em;
-	color:#38044e;
+	color:#FFFFFF;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
@@ -215,7 +215,7 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.9em;
-	color:#38044e;
+	color:#32CD32;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
@@ -239,7 +239,7 @@ body {
         -moz-animation-fill-mode: forwards;
 
         font-size:0.9em;
-	color:#38044e;
+	color:#FF7F50;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
         margin:left;
@@ -310,7 +310,7 @@ body {
         -ms-animation-fill-mode: forwards;   
         -moz-animation-fill-mode: forwards;
 
-        font-size:1em;
+        font-size:1.1em;
 	color:#FFD700;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
@@ -334,7 +334,7 @@ body {
         -ms-animation-fill-mode: forwards;   
         -moz-animation-fill-mode: forwards;
 
-        font-size:1em;
+        font-size:1.1em;
 	color:#FFD700;
         background-color:rgba(152,174,254,0.6);
         width:fit-content;
